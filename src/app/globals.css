@@ -394,8 +394,9 @@ h1 em { display: block; color: var(--sun); font-weight: 500; letter-spacing: -0.
 .footer-socials svg { width: 22px; height: 22px; }
 .footer-socials .footer-social-whatsapp { color: #fff; background: #25d366; border-color: #25d366; }
 .footer-socials .footer-social-instagram { color: #fff; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); border-color: transparent; }
+.footer-socials .footer-social-tiktok { color: #fff; background: #000; border-color: #000; }
 .footer-socials .footer-social-email { color: #fff; background: var(--deep); border-color: var(--deep); }
-.footer-socials .footer-social-whatsapp:hover, .footer-socials .footer-social-instagram:hover, .footer-socials .footer-social-email:hover { color: #fff; filter: brightness(0.92); }
+.footer-socials .footer-social-whatsapp:hover, .footer-socials .footer-social-instagram:hover, .footer-socials .footer-social-tiktok:hover, .footer-socials .footer-social-email:hover { color: #fff; filter: brightness(0.92); }
 .footer a { transition: color 180ms ease, transform 180ms ease, filter 180ms ease; }
 .footer a:hover { color: var(--river); }
 .mobile-actions { display: none; }

@@ -112,7 +112,10 @@ export function organizationJsonLd(language = "es") {
       { "@type": "AdministrativeArea", name: "Tambopata" },
       { "@type": "City", name: "Puerto Maldonado" },
     ],
-    sameAs: ["https://www.instagram.com/shapingotoursperu/"],
+    sameAs: [
+      "https://www.instagram.com/shapingotoursperu/",
+      "https://www.tiktok.com/@shapingotours",
+    ],
   };
 }
 
